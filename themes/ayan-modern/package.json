@@ -30,6 +30,9 @@
     "ws@^8": "^8.23.0",
     "websocket-driver": "^0.8.1",
     "glob": "^14.0.7",
-    "npm-packlist": "^11.3.2"
+    "npm-packlist": "^11.3.2",
+    "css-select@^5": {
+      "domutils": "^4.1.2"
+    }
   }
 }
