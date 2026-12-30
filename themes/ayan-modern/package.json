@@ -10,7 +10,7 @@
     "packages-update": "wp-scripts packages-update"
   },
   "devDependencies": {
-    "@wordpress/scripts": "^36.1.0",
+    "@wordpress/scripts": "^38.0.1",
     "jsdom": "^31.3.0",
     "webpack-remove-empty-scripts": "^1.0.4"
   },
