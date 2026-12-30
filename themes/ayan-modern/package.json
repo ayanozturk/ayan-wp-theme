@@ -11,7 +11,7 @@
   },
   "devDependencies": {
     "@wordpress/scripts": "^36.1.0",
-    "jsdom": "^30.1.3",
+    "jsdom": "^31.3.0",
     "webpack-remove-empty-scripts": "^1.0.4"
   },
   "overrides": {
